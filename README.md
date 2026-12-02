@@ -1,8 +1,8 @@
-# 📚 Interview Question Tracker
+# 📚 InterviewVault
 
 A **Spring Boot REST API** application developed to help users organize and manage coding interview questions. The application supports complete CRUD operations along with search functionality based on company, topic, difficulty, and status.
 
-> **Developed as a Java Spring Boot Project for Academic Submission**
+> **Developed as a Java Spring Boot Project**
 
 ---
 
@@ -200,7 +200,7 @@ git clone https://github.com/lakshmilasya5/InterviewVault.git
 ## 2️⃣ Create MySQL Database
 
 ```sql
-CREATE DATABASE interview_tracker;
+CREATE DATABASE interview_vault;
 ```
 
 ## 3️⃣ Configure Database
@@ -208,7 +208,7 @@ CREATE DATABASE interview_tracker;
 Update `application.properties`
 
 ```properties
-spring.datasource.url=jdbc:mysql://localhost:3306/interview_tracker
+spring.datasource.url=jdbc:mysql://localhost:3306/interview_vault
 spring.datasource.username=root
 spring.datasource.password=YOUR_PASSWORD
 ```
@@ -218,7 +218,7 @@ spring.datasource.password=YOUR_PASSWORD
 Run
 
 ```
-InterviewTrackerApplication.java
+InterviewVaultApplication.java
 ```
 
 or
@@ -296,8 +296,3 @@ Bachelor Of Technology
 
 VIT AP University
 
----
-
-# 📄 License
-
-This project was developed for educational and academic submission purposes.
