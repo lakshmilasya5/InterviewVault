@@ -93,7 +93,7 @@ The project follows the **Controller → Service → Repository → Database** l
 # 📂 Project Structure
 
 ```
-InterviewTracker
+InterviewVault
 │
 ├── controller
 │     └── QuestionController.java
@@ -115,7 +115,7 @@ InterviewTracker
 ├── resources
 │     └── application.properties
 │
-└── InterviewTrackerApplication.java
+└── InterviewVaultApplication.java
 ```
 
 ---
