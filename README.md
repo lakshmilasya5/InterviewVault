@@ -290,11 +290,11 @@ This project demonstrates:
 
 # 👨‍💻 Developer
 
-**Harsh Makwana**
+**Lakshmi Lasya**
 
-Master of Computer Applications (MCA)
+Bachelor Of Technology
 
-NMIMS MPSTME
+VIT AP University
 
 ---
 
