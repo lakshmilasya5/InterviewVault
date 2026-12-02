@@ -194,7 +194,7 @@ InterviewTracker
 ## 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/<YOUR_GITHUB_USERNAME>/InterviewTracker.git
+git clone https://github.com/lakshmilasya5/InterviewVault.git
 ```
 
 ## 2️⃣ Create MySQL Database
